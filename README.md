@@ -71,3 +71,5 @@ context but also in the context of a normal Apache request.
 See also
 -
 http://www.mugo.ca/Blog/mugo-queue-ezpublish-tasks
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
